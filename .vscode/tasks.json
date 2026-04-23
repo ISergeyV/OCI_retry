@@ -1,0 +1,37 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Python: Create Venv",
+            "type": "shell",
+            "command": "python -m venv .venv",
+            "windows": {
+                "command": "python -m venv .venv"
+            },
+            "group": "none",
+            "presentation": {
+                "reveal": "always",
+                "panel": "new",
+                "clear": true
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Python: Install Requirements",
+            "type": "shell",
+            "command": ".venv/Scripts/python -m pip install -r requirements.txt",
+            "windows": {
+                "command": ".\\.venv\\Scripts\\python.exe -m pip install -r requirements.txt"
+            },
+            "dependsOn": [
+                "Python: Create Venv"
+            ],
+            "group": "none",
+            "presentation": {
+                "reveal": "always",
+                "panel": "new"
+            },
+            "problemMatcher": []
+        }
+    ]
+}
